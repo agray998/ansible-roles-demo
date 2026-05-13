@@ -1,0 +1,9 @@
+- name: configure
+  hosts: localhost
+  become: true
+  vars_prompt:
+  - name: password
+  roles:
+  - roles/dev
+  - roles/docker
+  - roles/jenkins
